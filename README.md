@@ -11,7 +11,7 @@ InsightIQ is a business intelligence and sales analytics project developed to ex
 - Develop an interactive dashboard for business decision-making.
 
 ## Dataset
-The project uses the Global Superstore dataset (2011–2015), obtained from Kaggle.
+The project uses the Global Superstore dataset (2011–2014), obtained from Kaggle.
 
 The dataset contains retail transaction information, including orders, customers, products, sales, discounts, shipping, and profit.
 
