@@ -66,6 +66,8 @@ Python, Streamlit, Pandas, NumPy, Plotly and OpenPyXL.
 
 [InsightIQ 1.0 - Power BI Dashboard](https://app.powerbi.com/groups/me/reports/4c27fa74-57c6-4f88-b204-a277d1f34a38/7f9d2f6c7c5c2294cd3c?experience=power-bi)
 
+Power BI Access Note: The dashboard is published to Power BI Service, but public access is restricted by the institution's administrator. The .pbix file is available in the dashboard folder for viewing through Power BI Desktop.
+
 ### Deployment Note
 InsightIQ 2.0 is deployed using Streamlit Community Cloud.
 
