@@ -5,20 +5,14 @@ import numpy as np
 import plotly.express as px
 import io
 
-# --------------------------------------------------
 # PAGE CONFIGURATION
-# --------------------------------------------------
-
 st.set_page_config(
     page_title="InsightIQ | Business Intelligence",
     page_icon="📊",
     layout="wide"
 )
 
-# --------------------------------------------------
 # CUSTOM STYLING
-# --------------------------------------------------
-
 st.markdown("""
 <style>
 .stApp {
@@ -44,10 +38,7 @@ div[data-testid="stMetric"] {
 </style>
 """, unsafe_allow_html=True)
 
-# --------------------------------------------------
 # HEADER
-# --------------------------------------------------
-
 st.markdown(
     '<div class="main-title">InsightIQ</div>',
     unsafe_allow_html=True
@@ -60,10 +51,7 @@ st.markdown(
     unsafe_allow_html=True
 )
 
-# --------------------------------------------------
 # SIDEBAR
-# --------------------------------------------------
-
 st.sidebar.title("InsightIQ")
 st.sidebar.caption("Your data analysis workspace")
 
@@ -75,10 +63,8 @@ uploaded_file = st.sidebar.file_uploader(
 st.sidebar.markdown("---")
 st.sidebar.caption("InsightIQ 2.0 | Data Analytics")
 
-# --------------------------------------------------
-# WELCOME SCREEN
-# --------------------------------------------------
 
+# WELCOME SCREEN
 if uploaded_file is None:
 
     st.info(
@@ -99,10 +85,8 @@ if uploaded_file is None:
         "Upload → Profile → Analyse → Clean → Discover Insights"
     )
 
-# --------------------------------------------------
-# DATA UPLOAD AND ANALYSIS
-# --------------------------------------------------
 
+# DATA UPLOAD AND ANALYSIS
 else:
 
     try:
@@ -125,9 +109,8 @@ else:
             st.warning("The uploaded dataset contains no columns.")
             st.stop()
 
-        # --------------------------------------------------
+    
         # DATA TYPE IDENTIFICATION
-        # --------------------------------------------------
 
         numeric_cols = df.select_dtypes(
             include=np.number
@@ -148,10 +131,8 @@ else:
             and col not in datetime_cols
         ]
 
-        # --------------------------------------------------
+        
         # OVERVIEW
-        # --------------------------------------------------
-
         st.success(f"Successfully analysed: {uploaded_file.name}")
 
         st.subheader("Dataset Overview")
@@ -171,10 +152,8 @@ else:
 
         st.markdown("---")
 
-        # --------------------------------------------------
+        
         # NAVIGATION TABS
-        # --------------------------------------------------
-
         overview_tab, quality_tab, stats_tab, preview_tab, cleaning_tab, forecast_tab = st.tabs([
             "Dataset Profile",
             "Data Quality",
@@ -183,10 +162,8 @@ else:
             "Data Cleaning",
             "Predictive Analytics"
         ])
-        # --------------------------------------------------
+        
         # DATASET PROFILE
-        # --------------------------------------------------
-
         with overview_tab:
 
             st.subheader("Dataset Composition")
@@ -243,10 +220,8 @@ else:
 
             st.plotly_chart(fig, use_container_width=True)
 
-        # --------------------------------------------------
+        
         # DATA QUALITY
-        # --------------------------------------------------
-
         with quality_tab:
 
             st.subheader("Data Quality Assessment")
@@ -310,10 +285,8 @@ else:
                 f"{completeness:.2f}%"
             )
 
-        # --------------------------------------------------
+        
         # STATISTICAL SUMMARY
-        # --------------------------------------------------
-
         with stats_tab:
 
             st.subheader("Statistical Summary")
@@ -390,10 +363,8 @@ else:
                     use_container_width=True
                 )
 
-        # --------------------------------------------------
+        
         # DATA PREVIEW
-        # --------------------------------------------------
-
         with preview_tab:
 
             st.subheader("Dataset Preview")
@@ -408,9 +379,8 @@ else:
                 use_container_width=True,
                 hide_index=True
             )
-                # --------------------------------------------------
+                
         # DATA CLEANING
-        # --------------------------------------------------
 
         with cleaning_tab:
 
@@ -513,9 +483,8 @@ else:
                     file_name="insightiq_cleaned_dataset.csv",
                     mime="text/csv"
                 )
-                        # --------------------------------------------------
+                        
         # PREDICTIVE ANALYTICS
-        # --------------------------------------------------
 
         with forecast_tab:
 
@@ -716,9 +685,8 @@ else:
                     "date/time column and one numerical column."
                 )
 
-        # --------------------------------------------------
+    
         # AUTOMATIC DATASET PROFILING
-        # --------------------------------------------------
 
         st.markdown("---")
         st.markdown("## Dataset Profiling")
@@ -790,10 +758,8 @@ else:
             st.write("**Date-Time Columns**")
             st.write(datetime_cols if datetime_cols else "None detected")
 
-        # --------------------------------------------------
+    
         # INTERACTIVE DATA VISUALIZATION
-        # --------------------------------------------------
-
         st.markdown("---")
         st.markdown("## Interactive Data Analysis")
         st.caption(
@@ -973,9 +939,8 @@ else:
             )
 
 
-        # --------------------------------------------------
+
         # AUTOMATED BUSINESS INSIGHTS ENGINE
-        # --------------------------------------------------
 
         st.markdown("---")
         st.markdown("## Automated Insights")
@@ -993,7 +958,7 @@ else:
             f"across {len(df.columns)} columns."
         )
 
-                # Exclude identifiers and location codes
+            # Exclude identifiers and location codes
         excluded_numeric = ["id", "postal", "zip", "code"]
 
         meaningful_numeric_cols = [
@@ -1022,7 +987,7 @@ else:
 
         # 2. CATEGORICAL PATTERN DETECTION
 
-                # Exclude identifier columns from categorical insights
+                
                 excluded_categorical = [
             "id", "order id", "customer id",
             "product id", "row id",
