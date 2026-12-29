@@ -41,3 +41,39 @@ The Power BI dashboard presents key performance indicators, category-wise sales,
 
 ## Project Status
 Initial analytics and dashboard prototype completed.
+
+## Additional Application – InsightIQ 2.0
+
+InsightIQ 2.0 extends the original sales analytics project into a dynamic, interactive data analytics application.
+
+Unlike the original Power BI dashboard, this version allows users to upload their own CSV or Excel datasets and perform automated analysis.
+
+### Key Features
+- Dataset profiling and structural analysis
+- Data quality assessment
+- Statistical summaries
+- Interactive data visualizations
+- Automated analytical insights
+- Data cleaning and cleaned dataset export
+- Linear trend-based forecasting
+- Forecast results and CSV downloads
+
+### Technology Stack
+Python, Streamlit, Pandas, NumPy, Plotly and OpenPyXL.
+
+### Live Application
+[Open InsightIQ 2.0 – Streamlit App](PASTE_YOUR_STREAMLIT_URL_HERE)
+
+### Deployment Note
+InsightIQ 2.0 is deployed using Streamlit Community Cloud.
+
+## Project Versions
+
+| Aspect | InsightIQ 1.0 | InsightIQ 2.0 |
+|---|---|---|
+| Platform | Power BI | Streamlit |
+| Data Source | Global Superstore dataset | User-uploaded CSV and Excel files |
+| Core Functionality | Retail sales and profitability analysis | Dynamic dataset analysis and profiling |
+| Data Processing | Python-based preprocessing | Interactive data cleaning |
+| Analytical Features | Sales trends, category performance and discount impact | Statistical analysis, automated insights and forecasting |
+| Outputs | Interactive business dashboard | Visualizations, cleaned datasets and forecast downloads |
