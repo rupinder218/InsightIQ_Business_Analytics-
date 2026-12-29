@@ -62,7 +62,9 @@ Unlike the original Power BI dashboard, this version allows users to upload thei
 Python, Streamlit, Pandas, NumPy, Plotly and OpenPyXL.
 
 ### Live Application
-[Open InsightIQ 2.0 – Streamlit App](PASTE_YOUR_STREAMLIT_URL_HERE)
+[Open InsightIQ 2.0 – Streamlit App](https://dvrq9wudc7qztegh6wfjql.streamlit.app/)
+
+[InsightIQ 1.0 - Power BI Dashboard](https://app.powerbi.com/groups/me/reports/4c27fa74-57c6-4f88-b204-a277d1f34a38/7f9d2f6c7c5c2294cd3c?experience=power-bi)
 
 ### Deployment Note
 InsightIQ 2.0 is deployed using Streamlit Community Cloud.
